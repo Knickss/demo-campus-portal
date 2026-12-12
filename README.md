@@ -1,6 +1,8 @@
 # Demo Campus Portal
 
-Demo Campus Portal is a PHP and MariaDB school portal for a fictional campus. It brings together separate workspaces for students, faculty, and administrators in one web application. The screenshots use fictional accounts and academic records.
+> This repository is a sanitized portfolio version of a project developed for the **Information Assurance and Security 1** course. The original school branding was replaced, and credentials, uploaded photos, and personal records were removed. Screenshots and sample records use fictional data.
+
+Demo Campus Portal is a PHP and MariaDB school portal for a fictional campus. It brings together separate workspaces for students, faculty, and administrators in one web application.
 
 ## Screenshots
 
